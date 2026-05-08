@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- ===== META: 基本設定 ===== -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- ===== SEO: meta基本設定 ===== -->
+  <title>金多大学 - 圧倒的な富と狂気が交差する学究の地</title>
+  <meta name="description" content="金多大学は、東京ドーム10個分の敷地に遊園地、動物園、水族館を擁する世界で唯一の大学です。札束を教科書に、ギャンブルを学問とする究極の贅沢を体験してください。">
+  <meta name="keywords" content="金多大学, ギャンブル大学, 贅沢, 教育, 富豪, 遊園地大学">
+  <meta name="author" content="Kinda University Official">
+  <link rel="canonical" href="https://kinda-university.example.com">
+
+  <!-- ===== SEO: OGP (SNS共有用) ===== -->
+  <meta property="og:title" content="金多大学 - 圧倒的な富と狂気が交差する学究の地">
+  <meta property="og:description" content="金多大学は、東京ドーム10個分の敷地に遊園地、動物園、水族館を擁する世界で唯一の大学です。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kinda-university.example.com">
+  <meta property="og:image" content="https://kinda-university.example.com/ogp.png">
+  <meta property="og:site_name" content="金多大学">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- ===== SEO: 構造化データ (JSON-LD) ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "金多大学",
+    "description": "富とギャンブルを教える世界最高峰の私立大学",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "黄金区",
+      "addressRegion": "富豪県"
+    }
+  }
+  </script>
+
+  <!-- ===== STYLE: CSS変数定義 ===== -->
+  <style>
+    :root {
+      --bg-dark: #1a1410;
+      --bg-deep: #251c14;
+      --gold: #d4af37;
+      --gold-light: #f5e6c8;
+      --gold-dark: #b8941f;
+      --text: #f5e6c8;
+      --font-serif: 'Yu Mincho', 'Hiragino Mincho ProN', Georgia, serif;
+    }
+
+    <!-- ===== STYLE: リセット・共通 ===== -->
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background-color: var(--bg-dark); color: var(--text); font-family: var(--font-serif); line-height: 1.8; letter-spacing: 0.1em; }
+    h1, h2, h3 { color: var(--gold); margin-bottom: 1.5rem; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+    .btn { display: inline-block; padding: 15px 40px; border: 1px solid var(--gold); color: var(--gold); text-decoration: none; transition: 0.3s; }
+    .btn:hover { background: var(--gold); color: var(--bg-dark); }
+
+    <!-- ===== STYLE: ナビゲーション ===== -->
+    header { padding: 30px 0; border-bottom: 1px solid var(--gold); display: flex; justify-content: space-between; align-items: center; }
+    .nav-menu { display: flex; gap: 30px; }
+    .nav-menu a { color: var(--text); text-decoration: none; }
+
+    <!-- ===== STYLE: ヒーローセクション ===== -->
+    .hero { height: 80vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: radial-gradient(circle, var(--bg-deep) 0%, var(--bg-dark) 100%); }
+    .hero h1 { font-size: clamp(2rem, 5vw, 4rem); }
+
+    <!-- ===== STYLE: 各セクション共通 ===== -->
+    section { padding: 100px 0; }
+    .section-title { text-align: center; font-size: 2.5rem; margin-bottom: 60px; position: relative; }
+    .section-title::after { content: ''; display: block; width: 60px; height: 2px; background: var(--gold); margin: 20px auto; }
+
+    <!-- ===== STYLE: カード・グリッド ===== -->
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; }
+    .card { border: 1px solid var(--gold); padding: 30px; background: rgba(255,255,255,0.03); transition: transform 0.3s; }
+    .card:hover { transform: translateY(-10px); }
+
+    <!-- ===== STYLE: フォーム ===== -->
+    .form-group { margin-bottom: 20px; }
+    input, textarea { width: 100%; padding: 15px; background: transparent; border: 1px solid var(--gold); color: white; }
+
+    <!-- ===== STYLE: フッター ===== -->
+    footer { text-align: center; padding: 50px 0; border-top: 1px solid var(--gold); font-size: 0.9rem; }
+
+    <!-- ===== STYLE: レスポンシブ (スマホ) ===== -->
+    @media (max-width: 767px) { .nav-menu { display: none; } }
+  </style>
+</head>
+<body>
+
+  <!-- ===== SECTION: ナビゲーションバー ===== -->
+  <header class="container">
+    <div class="logo">金多大学 - KINDA UNIVERSITY</div>
+    <nav class="nav-menu">
+      <a href="#about">大学概要</a>
+      <a href="#features">キャンパスの特徴</a>
+      <a href="#curriculum">教育内容</a>
+      <a href="#contact">入学志願</a>
+    </nav>
+  </header>
+
+  <!-- ===== SECTION: ヒーロー ===== -->
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>金があり過ぎて、<br>学校制度が無茶苦茶な大学。</h1>
+        <p>ここは、東京ドーム10個分の敷地に遊園地と水族館を擁する、世界で唯一の学究の地。</p>
+        <br>
+        <a href="#contact" class="btn">入学志願書を提出する</a>
+      </div>
+    </section>
+
+    <!-- ===== SECTION: About / 概要 ===== -->
+    <section id="about" class="container">
+      <h2 class="section-title">金多大学とは</h2>
+      <p>金多大学は、従来の教育概念を根本から覆すために設立されました。私たちは信じています。「貧困こそが学問の敵である」と。当大学のキャンパスは、東京ドーム10個分という広大な敷地を誇り、その中には最新鋭の遊園地、世界最大級の動物園、そして深海を再現した水族館が併設されています。学食のメニューには高級キャビアやトリュフが常備され、教科書はすべて最高品質の紙幣（一万円札束）で構成されています。ここでは、お金をいかに効率的に、そして優雅に使い切るかが、真の教養として評価されます。</p>
+    </section>
+
+    <!-- ===== SECTION: 特徴・強み ===== -->
+    <section id="features" class="container">
+      <h2 class="section-title">圧倒的なキャンパス設備</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>遊園地キャンパス</h3>
+          <p>講義棟への移動は、専用のジェットコースターで行います。脳を刺激し、アドレナリンを分泌させることで、記憶の定着率を最大化させる独自の学習メソッドです。</p>
+        </div>
+        <div class="card">
+          <h3>動物園・水族館</h3>
+          <p>生物学の授業では、ライオンの檻の中でディスカッションを行います。また、水族館ではイルカと共に泳ぎながら、海洋経済学を学ぶことが可能です。</p>
+        </div>
+        <div class="card">
+          <h3>滞在型経済教育</h3>
+          <p>当大学の卒業要件は、「在学期間中に1,000万円以上を消費すること」です。金を使わずに帰宅することは許されません。経済を回すことこそが、社会貢献の第一歩です。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION: サービス・コンテンツ詳細 ===== -->
+    <section id="curriculum" class="container">
+      <h2 class="section-title">狂気のカリキュラム</h2>
+      <p>当大学の授業は、すべてギャンブルを通じて行われます。数学を学ぶためにパチンコの期待値を計算し、心理学を学ぶためにポーカーで相手の表情を読み取ります。運と実力が交差する場所でこそ、真の知性は磨かれるのです。</p>
+      <ul>
+        <li>パチンコ実習（確率論・統計学）</li>
+        <li>競馬予想論（マクロ経済学・データサイエンス）</li>
+        <li>カジノ経営学（リスクマネジメント・法学）</li>
+      </ul>
+    </section>
+
+    <!-- ===== SECTION: お問い合わせフォーム ===== -->
+    <section id="contact" class="container">
+      <h2 class="section-title">入学志願</h2>
+      <form>
+        <div class="form-group"><input type="text" placeholder="氏名"></div>
+        <div class="form-group"><input type="email" placeholder="メールアドレス"></div>
+        <div class="form-group"><textarea placeholder="自己PR（所持資産について明記してください）"></textarea></div>
+        <button type="button" class="btn" onclick="alert('志願書を受理しました。面接には金塊をご持参ください。')">送信</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- ===== SECTION: フッター ===== -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 金多大学 KINDA UNIVERSITY All Rights Reserved.</p>
+      <p>住所：黄金区金多町1-1-1 黄金タワー内</p>
+    </div>
+  </footer>
+
+  <script>
+    // ===== JS: ハンバーガーメニュー =====
+    // 本サイトはシンプル構成のため、必要に応じて実装
+
+    // ===== JS: スムーススクロール =====
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    // ===== JS: スクロールアニメーション =====
+    window.addEventListener('scroll', () => {
+      const cards = document.querySelectorAll('.card');
+      cards.forEach(card => {
+        if(card.getBoundingClientRect().top < window.innerHeight - 100) {
+          card.style.opacity = '1';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
